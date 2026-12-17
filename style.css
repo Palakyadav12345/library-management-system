@@ -1,0 +1,41 @@
+body.app-body {
+    background-color: #f5f6fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-main {
+    flex: 1 0 auto;
+}
+
+.stat-card {
+    border-left: 4px solid #0d6efd;
+    transition: box-shadow .15s ease-in-out;
+}
+
+.stat-card:hover {
+    box-shadow: 0 .35rem 1rem rgba(0, 0, 0, .12);
+}
+
+.stat-card .stat-value {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.stat-card .stat-label {
+    color: #6c757d;
+    font-size: .85rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.table thead th {
+    vertical-align: middle;
+}
+
+.auth-card {
+    max-width: 420px;
+    margin: 8vh auto 0;
+}
